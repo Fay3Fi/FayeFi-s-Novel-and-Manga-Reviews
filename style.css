@@ -40,9 +40,12 @@ footer {
     font-family: Cambria, candara, Arial, sans-serif;
     font-style: italic;
 }
-.image {
+th {
+    border: solid, 1px, #ffd8fc;
+}
+td {
+    border: solid, 1px, #ffd8fc;
     line-height: 0%;
-    border: double, 5px, #ffffff;
 }
 a:link {
     color: #ff00c4;
@@ -55,4 +58,20 @@ a:hover {
 }
 a:active {
     color: #ffffff;
+}
+
+.leftimages {
+    display: inline-block;
+    vertical-align: middle;
+}
+.centretext {
+    display: inline-block;
+    max-width: 600px;
+}
+.rightimages {
+    display: inline-block;
+}
+.reviewimage {
+    margin: auto;
+    display: block;
 }
