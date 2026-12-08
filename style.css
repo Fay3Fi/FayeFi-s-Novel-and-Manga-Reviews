@@ -11,11 +11,21 @@ main {
 header {
     color: #ffd8fc;
     text-align: center;
-    text-decoration: underline;
     font-weight: bold;
     font-style: italic;
     font-family: "Cascadia Code", candara, sans-serif;
     background-color: #6c007f;
+    font-size: 25px;
+}
+.home {
+    display: inline-block;
+    margin: auto;
+}
+.title {
+    display: inline-block;
+    text-decoration: underline;
+    margin: auto;
+    padding: 28px;
 }
 nav {
     color: #ffd8fc;
@@ -63,15 +73,25 @@ a:active {
 .leftimages {
     display: inline-block;
     vertical-align: middle;
+    margin-left: auto;
 }
 .centretext {
     display: inline-block;
-    max-width: 600px;
+    max-width: 1000px;
+    padding-left: 5%;
+    padding-right: 5%;
+    font-size: 25px;
 }
 .rightimages {
     display: inline-block;
+    vertical-align: middle;
+    margin-right: auto;
 }
 .reviewimage {
+    margin: auto;
+    display: block;
+}
+.covers {
     margin: auto;
     display: block;
 }
