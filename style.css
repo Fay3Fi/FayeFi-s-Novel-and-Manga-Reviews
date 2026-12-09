@@ -7,6 +7,9 @@ main {
     font-size: 18px;
     font-family: candara, Arial, Helvetica, sans-serif;
     font-weight: 500;
+    margin: auto;
+    height: auto;
+    align-content: center;
 }
 header {
     color: #ffd8fc;
@@ -38,6 +41,8 @@ table {
     margin-left: auto;
     margin-right: auto;
     background-color: #220031;
+    width: auto;
+    height: auto;
 }
 footer {
     color: #ffd8fc;
@@ -74,6 +79,11 @@ a:active {
     display: inline-block;
     vertical-align: middle;
     margin-left: auto;
+    margin-bottom: auto;
+    margin-top: auto;
+}
+.image1 {
+    margin-bottom: 50%;
 }
 .centretext {
     display: inline-block;
@@ -81,11 +91,17 @@ a:active {
     padding-left: 5%;
     padding-right: 5%;
     font-size: 25px;
+    height: auto;
 }
 .rightimages {
     display: inline-block;
     vertical-align: middle;
     margin-right: auto;
+    margin-bottom: auto;
+    margin-top: auto;
+}
+.cover1 {
+    margin-bottom: 100%;
 }
 .reviewimage {
     margin: auto;
@@ -94,4 +110,9 @@ a:active {
 .covers {
     margin: auto;
     display: block;
+}
+.overview {
+    max-width: 1500px;
+    margin: auto;
+    font-size: 25px;
 }
